@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>over mij</title>
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  font-family: verdana;
+  font-size: 20px;
+}
+</style>
+</head>
+<body>
+
+<h1>over mij</h1>
+
+
+
+
+
+<h3>Hoi wat leuk dat je op mijn webside kijkt! Ik ben Isis Koudijs en ik zit al sinds groep 3 op voetbal. Ik ben door een schoolvoetbal tournooi op voetbal gegaan en ik ben daarna nooit meer gestopt. Ik speel bij de club ZOB en ik train daar op maandag en woensdag. Op zaterdag heb daar wedstrijden. Bij die voetbal trainingen vind ik de oefeningen altijd het belangrijkst, omdat je daarvan meer leert. Daarom heb ik deze website gemaakt.  </h3>
+
+<img src="https://www.hetamsterdamschevoetbal.nl/wp-content/uploads/2019/09/zuidoosterpark-660x330.png" width="300" height="200">
+
+				<footer style="border:2px solid slateblue;">         2025 Voetbal Website | Gemaakt door Isis Koudijs</footer>
+
+
+</body>
+</html>
